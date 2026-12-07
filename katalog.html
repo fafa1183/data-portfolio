@@ -1,0 +1,1769 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jasa Katalogisasi &amp; Klasifikasi DDC Perpustakaan — PORTFAFA</title>
+<meta name="description" content="Jasa katalogisasi &amp; klasifikasi DDC untuk perpustakaan sekolah, kampus, dan komunitas. Hasilnya bersih, konsisten, dan siap impor ke SLiMS.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://portfafa.eu.cc/katalog.html">
+<meta property="og:title" content="Jasa Katalogisasi &amp; Klasifikasi DDC Perpustakaan — PORTFAFA">
+<meta property="og:description" content="Katalogisasi &amp; klasifikasi DDC untuk perpustakaan sekolah, kampus, dan komunitas. Hasilnya bersih, konsisten, dan siap impor ke SLiMS.">
+<meta property="og:image" content="https://portfafa.eu.cc/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jasa Katalogisasi &amp; Klasifikasi DDC Perpustakaan — PORTFAFA">
+<meta name="twitter:description" content="Katalogisasi &amp; klasifikasi DDC untuk perpustakaan sekolah, kampus, dan komunitas. Hasilnya bersih, konsisten, dan siap impor ke SLiMS.">
+<meta name="twitter:image" content="https://portfafa.eu.cc/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Jasa Katalogisasi & Klasifikasi DDC Perpustakaan",
+  "url": "https://portfafa.eu.cc/katalog.html",
+  "description": "Katalogisasi & klasifikasi DDC untuk perpustakaan sekolah, kampus, dan komunitas. Hasilnya bersih, konsisten, dan siap impor ke SLiMS.",
+  "provider": {
+    "@type": "Person",
+    "name": "Mochammad Nur Fakhruddin",
+    "email": "mailto:ongisnadefafa@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Malang",
+      "addressRegion": "Jawa Timur",
+      "addressCountry": "ID"
+    }
+  },
+  "areaServed": "ID"
+}
+</script>
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  try {
+    var t = localStorage.getItem('theme');
+    if (t !== 'dark' && t !== 'light') {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
+<style>
+  /* ═══ PORTFAFA V8 — "SWISS ARCHIVE" (Jasa Katalog Landing Page) ═════════ */
+  :root {
+    color-scheme: light;
+    --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+    --bg: #FAFAF8;
+    --surface: #FFFFFF;
+    --surface-subtle: #F2F2EE;
+    --surface-pure: #FFFFFF;
+    --ink: #141414;
+    --ink-2: #2C2C2A;
+    --muted: #5C5C58;
+    --rule: #DCDCD6;
+    --rule-strong: #141414;
+
+    --accent: #0E5F56;
+    --accent-hover: #094740;
+    --accent-ink: #FAFAF8;
+    --accent-tint: rgba(14, 95, 86, 0.065);
+    --accent-rule: rgba(14, 95, 86, 0.36);
+
+    --masthead-bg: rgba(250, 250, 248, 0.92);
+    --radius: 2px;
+    --ease: cubic-bezier(0.33, 1, 0.68, 1);
+    --dur-fast: 160ms;
+    --dur: 210ms;
+  }
+
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #101211;
+    --surface: #161918;
+    --surface-subtle: #1D211F;
+    --surface-pure: #FFFFFF;
+    --ink: #EDEDE6;
+    --ink-2: #C8C8C0;
+    --muted: #9A9E99;
+    --rule: #272B29;
+    --rule-strong: #EDEDE6;
+
+    --accent: #3EC6B4;
+    --accent-hover: #5BD4C4;
+    --accent-ink: #101211;
+    --accent-tint: rgba(62, 198, 180, 0.09);
+    --accent-rule: rgba(62, 198, 180, 0.38);
+
+    --masthead-bg: rgba(16, 18, 17, 0.92);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.62;
+    color: var(--ink);
+    background-color: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+    transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease);
+  }
+
+  ::selection { background: var(--accent); color: var(--accent-ink); }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  h1, h2, h3, h4, p, ul, ol, dl, dt, dd, figure, blockquote { margin: 0; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  .num, .hstat b, .paket-price, .addon-price, .cara-idx, .record-ddc {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Accent underline sweep for inline links */
+  a:not(.btn):not(.brand-lockup):not(.nav-link):not(.footer-top) {
+    color: var(--ink);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    background-image: linear-gradient(var(--accent), var(--accent));
+    background-repeat: no-repeat;
+    background-position: 0 calc(100% - 8px);
+    background-size: 0% 1.5px;
+    transition: color var(--dur-fast) var(--ease), background-size var(--dur) var(--ease);
+  }
+  a:not(.btn):not(.brand-lockup):not(.nav-link):not(.footer-top):hover,
+  a:not(.btn):not(.brand-lockup):not(.nav-link):not(.footer-top):focus-visible {
+    color: var(--accent);
+    background-size: 100% 1.5px;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    z-index: 200;
+    padding: 10px 16px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: var(--radius);
+  }
+  .skip-link:focus { left: 16px; }
+
+  .wrap {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* ── Slim Sticky Swiss Top Bar ───────────────────────────────────────── */
+  .masthead {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: var(--masthead-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--rule);
+    transition: background-color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+  }
+  .masthead-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 56px;
+  }
+  .brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    text-decoration: none;
+    color: var(--ink);
+    flex-shrink: 0;
+  }
+  .brand-stamp {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border: 1px solid var(--rule-strong);
+    border-radius: var(--radius);
+    background: var(--ink);
+    color: var(--bg);
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    transition: background-color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+  }
+  .brand-lockup:hover .brand-stamp {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  .brand-text {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+
+  .mast-nav {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .mast-nav::-webkit-scrollbar { display: none; }
+  .mast-nav a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 12px;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--muted);
+    white-space: nowrap;
+    transition: color var(--dur-fast) var(--ease);
+  }
+  .mast-nav a::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 0;
+    height: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform var(--dur) var(--ease);
+  }
+  .mast-nav a:hover { color: var(--ink); }
+  .mast-nav a:hover::after { transform: scaleX(1); }
+  .mast-nav a.is-current { color: var(--accent); font-weight: 600; }
+  .mast-nav a.is-current::after { transform: scaleX(1); }
+
+  .controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .theme-toggle {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0 13px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease);
+  }
+  .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+  .theme-toggle svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+  /* ── 1. Hero ──────────────────────────────────────────────────────────── */
+  header.hero {
+    padding: 64px 0 72px;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+
+  .hero-kicker-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .byline {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .kicker-dot {
+    width: 4px;
+    height: 4px;
+    background: var(--accent);
+  }
+  .role {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  h1.display {
+    font-family: var(--font-display);
+    font-size: clamp(38px, 5.2vw, 72px);
+    font-weight: 600;
+    line-height: 1.03;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+    max-width: 19ch;
+  }
+  .lede {
+    margin-top: 22px;
+    max-width: 58ch;
+    font-size: 1.08rem;
+    line-height: 1.65;
+    color: var(--ink-2);
+  }
+
+  .links {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    border: 1px solid var(--rule-strong);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+    line-height: 1.35;
+    cursor: pointer;
+    transition: transform var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  .btn.primary:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: var(--accent-ink);
+    transform: translateY(-2px);
+  }
+
+  .hero-stats-row {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-top: 2px solid var(--accent);
+    border-radius: var(--radius);
+  }
+  .hstat {
+    padding: 22px 24px;
+    border-right: 1px solid var(--rule);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+  }
+  .hstat:last-child { border-right: 0; }
+  .hstat-rev { flex-direction: column-reverse; }
+  .hstat b {
+    font-family: var(--font-mono);
+    font-size: clamp(1.9rem, 2.7vw, 2.45rem);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    color: var(--accent);
+  }
+  .hstat span {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    line-height: 1.45;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* ── Main Sections ────────────────────────────────────────────────────── */
+  main.wrap { padding-bottom: 0; }
+  main > section {
+    padding: 80px 0;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 64px;
+  }
+  main > section:last-of-type { border-bottom: 0; }
+
+  .section-head {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 20px;
+    margin-bottom: 36px;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  @media (min-width: 861px) {
+    main > section > .section-head {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      align-items: baseline;
+      gap: 24px;
+    }
+    main > section > .section-head .kicker { grid-column: 1 / 4; }
+    main > section > .section-head h2 { grid-column: 4 / 13; }
+  }
+  .kicker {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h2 {
+    font-family: var(--font-display);
+    font-size: clamp(28px, 3.3vw, 44px);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -0.028em;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  h3 {
+    font-family: var(--font-display);
+    font-size: clamp(19px, 1.7vw, 23px);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
+  /* ── 2. Before / After Slider ─────────────────────────────────────────── */
+  .hero-plate {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-top: 2px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+  .hero-plate-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    padding-bottom: 14px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .hero-plate-label {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .plate-hint {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .ba-slider {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    overflow: hidden;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    cursor: ew-resize;
+    user-select: none;
+    touch-action: none;
+    background: var(--surface-pure);
+  }
+  .ba-before, .ba-after { position: absolute; inset: 0; }
+  .ba-before img, .ba-after img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: top center;
+    display: block;
+    pointer-events: none;
+    background: var(--surface-pure);
+  }
+  .ba-after { clip-path: inset(0 0 0 50%); }
+  .ba-badge {
+    position: absolute;
+    top: 12px;
+    padding: 4px 9px;
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: var(--radius);
+    z-index: 3;
+  }
+  .ba-badge-before {
+    left: 12px;
+    background: #141414;
+    color: #FAFAF8;
+    border: 1px solid rgba(250, 250, 248, 0.24);
+  }
+  .ba-badge-after {
+    right: 12px;
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  .ba-handle {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    background: var(--accent);
+    z-index: 4;
+    cursor: ew-resize;
+  }
+  .ba-handle-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 2px;
+    background: var(--accent);
+    box-shadow: 0 0 0 1px rgba(250, 250, 248, 0.8);
+  }
+  .ba-handle-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--ink);
+    border: 1.5px solid var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  .ba-hint {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 4px 10px;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    background: rgba(20, 20, 20, 0.86);
+    color: #FAFAF8;
+    border-radius: var(--radius);
+    z-index: 3;
+    pointer-events: none;
+    white-space: nowrap;
+    max-width: calc(100% - 16px);
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .ba-inspect {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .ba-inspect figure { margin: 0; }
+
+  button.plate-frame {
+    appearance: none;
+    font: inherit;
+    color: inherit;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    background: var(--surface-pure);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    cursor: zoom-in;
+    transition: border-color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
+  }
+  button.plate-frame:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+  button.plate-frame img {
+    width: 100%;
+    height: auto;
+    max-height: 360px;
+    object-fit: contain;
+  }
+  button.plate-frame.ba-inspect-btn {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    width: auto;
+    min-height: 44px;
+    padding: 8px 14px;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background: var(--surface-subtle);
+    color: var(--ink-2);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
+  }
+  button.plate-frame.ba-inspect-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-2px);
+  }
+  .ba-inspect-go { white-space: nowrap; color: var(--accent); font-weight: 600; }
+
+  .specimen-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .specimen-bar.single { justify-content: space-between; }
+  .specimen-label {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .specimen-zoom {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    transition: color var(--dur-fast) var(--ease);
+  }
+  figure:hover .specimen-zoom { color: var(--accent); }
+  figcaption {
+    margin-top: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    line-height: 1.45;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* ── 3. Yang Anda Terima ──────────────────────────────────────────────── */
+  .deliver-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+  }
+  .record-card {
+    grid-column: span 7;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-top: 2px solid var(--accent);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .record-head {
+    padding: 14px 22px;
+    background: var(--surface-subtle);
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .record-head-title {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+  .record-head-tag {
+    padding: 3px 8px;
+    background: var(--accent-tint);
+    border: 1px solid var(--accent-rule);
+    border-radius: var(--radius);
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .field-flow {
+    padding: 13px 22px;
+    background: var(--accent-tint);
+    border-bottom: 1px solid var(--rule);
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: 0.03em;
+    color: var(--accent);
+  }
+  dl.record-fields {
+    margin: 0;
+  }
+  .record-row {
+    display: grid;
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 16px;
+    padding: 13px 22px;
+    border-bottom: 1px solid var(--rule);
+    align-items: baseline;
+  }
+  .record-row:last-child { border-bottom: 0; }
+  .record-row dt {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .record-row dd {
+    font-size: 0.94rem;
+    line-height: 1.5;
+    color: var(--ink);
+    word-break: break-word;
+  }
+  .record-row dd.record-ddc {
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--accent);
+    font-size: 1rem;
+  }
+  .record-foot {
+    padding: 12px 22px;
+    background: var(--surface-subtle);
+    border-top: 1px solid var(--rule);
+    font-family: var(--font-mono);
+    font-size: 0.69rem;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+
+  .deliver-side {
+    grid-column: span 5;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .deliver-list-box {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    padding: 22px;
+  }
+  .deliver-list-box h3 {
+    font-size: 1.15rem;
+    margin-bottom: 14px;
+  }
+  ul.deliver-list {
+    list-style: none;
+    padding: 0;
+    border-top: 1px solid var(--rule);
+  }
+  ul.deliver-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 0.94rem;
+    color: var(--ink-2);
+  }
+  ul.deliver-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+  ul.deliver-list li::before {
+    content: "✓";
+    font-family: var(--font-mono);
+    font-weight: 700;
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .proof-plate {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    padding: 16px;
+  }
+
+  /* ── 4. Paket ─────────────────────────────────────────────────────────── */
+  .paket-cols {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+  }
+  .paket-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    padding: 26px 24px;
+    transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease);
+  }
+  .paket-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+  }
+  .paket-card.featured {
+    border-color: var(--accent-rule);
+    border-top: 2px solid var(--accent);
+    background: linear-gradient(180deg, var(--accent-tint) 0%, var(--surface) 38%);
+  }
+  .offer-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .offer-idx {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+  }
+  .pkg-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: var(--radius);
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .paket-card h3 {
+    font-size: clamp(1.3rem, 1.9vw, 1.55rem);
+    margin-bottom: 8px;
+  }
+  .paket-price {
+    font-family: var(--font-mono);
+    font-size: clamp(1.65rem, 2.4vw, 2.05rem);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    color: var(--accent);
+    margin-bottom: 18px;
+  }
+  .pkg-points {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid var(--rule);
+  }
+  .pkg-points li {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 0.92rem;
+    color: var(--ink-2);
+  }
+  .pkg-points li::before {
+    content: "—";
+    font-family: var(--font-mono);
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+  .paket-btn { width: 100%; }
+
+  .addon-strip {
+    margin-top: 16px;
+    padding: 16px 22px;
+    background: var(--surface-subtle);
+    border: 1px solid var(--accent-rule);
+    border-left: 3px solid var(--accent);
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+  .addon-left {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    font-size: 0.95rem;
+    color: var(--ink);
+  }
+  .addon-tag {
+    padding: 3px 8px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    border-radius: var(--radius);
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .addon-price {
+    font-family: var(--font-mono);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--accent);
+    white-space: nowrap;
+  }
+
+  .paket-note {
+    margin-top: 14px;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  /* ── 5. Cara Kerja ────────────────────────────────────────────────────── */
+  ol.cara-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .cara-step {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-top: 2px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+  }
+  .cara-step:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+  }
+  .cara-idx {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+  }
+  .cara-step h3 {
+    font-size: 1.18rem;
+    line-height: 1.3;
+  }
+
+  /* ── 6. FAQ ───────────────────────────────────────────────────────────── */
+  .faq-layout {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 32px;
+    align-items: start;
+  }
+  .faq-aside { grid-column: span 4; }
+  .faq-aside .section-head { margin-bottom: 18px; }
+  .faq-aside p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+  .faq-list {
+    grid-column: span 8;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  details.faq {
+    border-bottom: 1px solid var(--rule);
+    transition: background-color var(--dur-fast) var(--ease);
+  }
+  details.faq:last-child { border-bottom: 0; }
+  details.faq[open] { background: var(--surface-subtle); }
+  details.faq summary {
+    min-height: 52px;
+    padding: 16px 48px 16px 20px;
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--ink);
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq summary::after {
+    content: "+";
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: var(--font-mono);
+    font-size: 1.15rem;
+    color: var(--accent);
+  }
+  details.faq[open] summary::after { content: "−"; }
+  details.faq p {
+    padding: 0 20px 20px;
+    color: var(--ink-2);
+    max-width: 66ch;
+    font-size: 0.95rem;
+    animation: faqFade 180ms var(--ease);
+  }
+  @keyframes faqFade { from { opacity: 0; } to { opacity: 1; } }
+
+  /* ── 7. CTA ───────────────────────────────────────────────────────────── */
+  .contact-sheet {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 32px;
+    align-items: center;
+    padding: 34px 32px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-top: 2px solid var(--accent);
+    border-radius: var(--radius);
+  }
+  .contact-sheet .kicker { margin-bottom: 10px; }
+  .contact-sheet h2 {
+    font-size: clamp(26px, 2.8vw, 38px);
+    margin-bottom: 12px;
+  }
+  .contact-lede {
+    font-size: 1rem;
+    line-height: 1.65;
+    color: var(--ink-2);
+    max-width: 48ch;
+  }
+  .cta-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .cta-actions .links {
+    margin-top: 0;
+    width: 100%;
+  }
+  .back-link {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  /* ── Footer ───────────────────────────────────────────────────────────── */
+  footer {
+    border-top: 1px solid var(--rule-strong);
+    background: var(--surface-subtle);
+    padding: 20px 0 28px;
+  }
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 24px;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    line-height: 1.6;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 20px;
+  }
+  .footer-top {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    white-space: nowrap;
+    transition: color var(--dur-fast) var(--ease);
+  }
+  .footer-top:hover { color: var(--accent); }
+
+  /* ── Lightbox Modal ───────────────────────────────────────────────────── */
+  dialog#lightbox {
+    max-width: min(94vw, 1120px);
+    max-height: 92vh;
+    margin: auto;
+    padding: 18px;
+    border: 1px solid var(--rule-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--ink);
+  }
+  dialog#lightbox::backdrop {
+    background: rgba(16, 18, 17, 0.78);
+    backdrop-filter: blur(4px);
+  }
+  .lb-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .lb-cap {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+  .lb-close {
+    appearance: none;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0 14px;
+    border: 1px solid var(--rule-strong);
+    border-radius: var(--radius);
+    background: transparent;
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+  }
+  .lb-close:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  .lb-img-wrap {
+    background: #FFFFFF;
+    padding: 10px;
+    border: 1px solid var(--rule);
+  }
+  .lb-img-wrap img {
+    max-height: 74vh;
+    width: auto;
+    margin: 0 auto;
+    object-fit: contain;
+  }
+
+  /* ── Subtle Scroll Reveal (150–250ms) ─────────────────────────────────── */
+  @media (prefers-reduced-motion: no-preference) {
+    html.js .reveal {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 220ms var(--ease), transform 220ms var(--ease);
+    }
+    html.js .reveal.is-visible {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* ── Responsive Breakpoints ───────────────────────────────────────────── */
+  @media (max-width: 980px) {
+    .deliver-grid, .faq-layout, .contact-sheet { grid-template-columns: 1fr; }
+    .record-card, .deliver-side, .faq-aside, .faq-list { grid-column: auto; }
+    .paket-cols, ol.cara-grid { grid-template-columns: 1fr; }
+
+    .masthead-inner { flex-wrap: wrap; row-gap: 0; }
+    .mast-nav { order: 3; flex: 1 0 100%; border-top: 1px solid var(--rule); padding: 2px 0; margin: 0 -4px; }
+    main > section { scroll-margin-top: 108px; }
+  }
+
+  @media (max-width: 768px) {
+    .wrap { padding: 0 18px; }
+    header.hero { padding: 36px 0 48px; }
+    .hero-stats-row { grid-template-columns: 1fr; margin-top: 28px; }
+    .hstat { border-right: 0; border-bottom: 1px solid var(--rule); padding: 16px 18px; }
+    .hstat:last-child { border-bottom: 0; }
+
+    main > section { padding: 56px 0; }
+    .hero-plate { padding: 14px; }
+    .contact-sheet { padding: 22px 18px; gap: 20px; }
+    .record-row { grid-template-columns: 1fr; gap: 4px; padding: 12px 18px; }
+    .record-head, .field-flow, .record-foot { padding-left: 18px; padding-right: 18px; }
+    .deliver-list-box, .paket-card, .cara-step { padding: 20px 18px; }
+  }
+
+  @media (max-width: 640px) {
+    .ba-badge { font-size: 9px; padding: 3px 6px; top: 8px; }
+    .ba-badge-before { left: 8px; }
+    .ba-badge-after { right: 8px; }
+    .ba-hint { font-size: 10px; bottom: 8px; }
+    .ba-handle-circle { width: 44px; height: 44px; }
+    h1.display { font-size: clamp(32px, 8.8vw, 44px); max-width: none; }
+  }
+
+  @media (max-width: 480px) {
+    .wrap { padding: 0 16px; }
+    .masthead-inner { min-height: 52px; gap: 8px; }
+    .brand-lockup { gap: 7px; }
+    .brand-stamp { width: 26px; height: 26px; font-size: 0.74rem; }
+    .brand-text { font-size: 0.62rem; letter-spacing: 0.06em; }
+    .theme-toggle { padding: 0 10px; font-size: 0.68rem; gap: 5px; }
+    .links { flex-direction: column; align-items: stretch; }
+    .links .btn { width: 100%; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+    html.js .reveal { opacity: 1 !important; transform: none !important; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+<nav class="masthead" aria-label="Navigasi utama">
+  <div class="wrap masthead-inner">
+    <a class="brand-lockup" href="index.html">
+      <span class="brand-stamp" aria-hidden="true">NF</span>
+      <span class="brand-text">PORTFAFA · JASA KATALOG</span>
+    </a>
+
+    <div class="mast-nav">
+      <a class="nav-link" href="#perbandingan">Sebelum/Sesudah</a>
+      <a class="nav-link" href="#standar">Yang Anda Terima</a>
+      <a class="nav-link" href="#paket">Paket</a>
+      <a class="nav-link" href="#cara-kerja">Cara Kerja</a>
+      <a class="nav-link" href="#faq">FAQ</a>
+    </div>
+
+    <div class="controls">
+      <button type="button" id="themeToggle" class="theme-toggle" aria-pressed="false" aria-label="Beralih ke mode gelap">Gelap</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-kicker-row">
+      <p class="byline">JASA KATALOGISASI PERPUSTAKAAN</p>
+      <span class="kicker-dot" aria-hidden="true"></span>
+      <p class="role">Klasifikasi DDC &amp; Format Siap Impor SLiMS</p>
+    </div>
+
+    <h1 class="display">Katalog berantakan masuk — katalog rapi standar DDC keluar.</h1>
+    <p class="lede">Katalogisasi &amp; klasifikasi DDC untuk perpustakaan sekolah, kampus, dan komunitas. Hasilnya bersih, konsisten, dan siap impor ke SLiMS.</p>
+
+    <div class="links">
+      <a class="btn primary" href="#paket">LIHAT PAKET</a>
+      <a class="btn" href="https://portfafa.eu.cc/demo.html">BUKA DEMO INTERAKTIF</a>
+    </div>
+
+    <div class="hero-stats-row" aria-label="Ringkasan data terverifikasi">
+      <div class="hstat"><b>9.692</b><span>baris data terverifikasi</span></div>
+      <div class="hstat"><b>1.653</b><span>rekod katalog</span></div>
+      <div class="hstat hstat-rev"><span>akurasi QC</span><b>100%</b></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="main-content">
+
+  <section id="perbandingan" class="reveal">
+    <div class="section-head">
+      <p class="kicker">01 — SEBELUM &amp; SESUDAH</p>
+      <h2>Dari Ekspor Mentah ke Katalog Terverifikasi</h2>
+    </div>
+
+    <div class="hero-plate">
+      <div class="hero-plate-head">
+        <p class="hero-plate-label">Perbandingan nyata — data mentah vs. katalog terstandar DDC</p>
+        <span class="plate-hint">Geser atau klik pelat untuk memperbesar</span>
+      </div>
+      <div class="ba-slider" data-ba-slider>
+        <div class="ba-before">
+          <img src="V2_1a_Katalog_Sebelum.jpg" width="1280" height="433" alt="Data katalog perpustakaan sebelum pembersihan">
+        </div>
+        <div class="ba-after">
+          <img src="V2_1b_Katalog_Sesudah.jpg" width="1280" height="693" alt="Data katalog perpustakaan sesudah pembersihan dan klasifikasi DDC">
+        </div>
+        <span class="ba-badge ba-badge-before">SEBELUM · MENTAH</span>
+        <span class="ba-badge ba-badge-after">SESUDAH · TERVERIFIKASI</span>
+        <div class="ba-handle" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Bandingkan data katalog sebelum dan sesudah">
+          <span class="ba-handle-line"></span>
+          <span class="ba-handle-circle">‹ ›</span>
+        </div>
+        <span class="ba-hint">Geser pembatas untuk membandingkan data mentah vs. terverifikasi</span>
+      </div>
+      <div class="ba-inspect">
+        <figure>
+          <button type="button" class="plate-frame ba-inspect-btn" data-zoom="V2_1a_Katalog_Sebelum.jpg">
+            <span>PLATE · Sebelum — data katalog mentah</span>
+            <span class="ba-inspect-go">· Perbesar ↗</span>
+          </button>
+          <figcaption hidden>Sebelum — data katalog mentah sebelum pembersihan</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="plate-frame ba-inspect-btn" data-zoom="V2_1b_Katalog_Sesudah.jpg">
+            <span>PLATE · Sesudah — subjek &amp; DDC terisi, pengarang bersih</span>
+            <span class="ba-inspect-go">· Perbesar ↗</span>
+          </button>
+          <figcaption hidden>Sesudah — data katalog bersih dengan subjek dan klasifikasi DDC</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="standar" class="reveal">
+    <div class="section-head">
+      <p class="kicker">02 — YANG ANDA TERIMA</p>
+      <h2>Yang Anda Terima</h2>
+    </div>
+
+    <div class="deliver-grid">
+      <article class="record-card">
+        <div class="record-head">
+          <span class="record-head-title">Contoh Rekod Katalog</span>
+          <span class="record-head-tag">URUTAN RUAS TETAP</span>
+        </div>
+        <div class="field-flow">Judul &rarr; Edisi &rarr; Penerbit &rarr; Halaman &rarr; Monograf &rarr; Keywords &rarr; Nomor DDC</div>
+        <dl class="record-fields">
+          <div class="record-row">
+            <dt>Judul</dt>
+            <dd>Pengantar Ilmu Perpustakaan / Sulistyo-Basuki</dd>
+          </div>
+          <div class="record-row">
+            <dt>Edisi</dt>
+            <dd>Cet. 1</dd>
+          </div>
+          <div class="record-row">
+            <dt>Penerbit</dt>
+            <dd>Jakarta : Gramedia Pustaka Utama, 1991</dd>
+          </div>
+          <div class="record-row">
+            <dt>Halaman</dt>
+            <dd>xii, 280 hlm. ; 21 cm</dd>
+          </div>
+          <div class="record-row">
+            <dt>Monograf</dt>
+            <dd>Teks — Monograf Tercetak</dd>
+          </div>
+          <div class="record-row">
+            <dt>Keywords</dt>
+            <dd>Ilmu Perpustakaan -- Perpustakaan -- Pengelolaan Koleksi</dd>
+          </div>
+          <div class="record-row">
+            <dt>Nomor DDC</dt>
+            <dd class="record-ddc">020.000</dd>
+          </div>
+        </dl>
+        <div class="record-foot">Contoh format isian rekod bibliografis siap impor ke kolom CSV SLiMS.</div>
+      </article>
+
+      <div class="deliver-side">
+        <div class="deliver-list-box">
+          <h3>Standar Keluaran Setiap Batch</h3>
+          <ul class="deliver-list">
+            <li>Tajuk &amp; deskripsi bibliografis konsisten</li>
+            <li>Nomor klasifikasi DDC tervalidasi</li>
+            <li>Format siap impor SLiMS (CSV)</li>
+            <li>Laporan QC per batch</li>
+          </ul>
+        </div>
+
+        <figure class="plate proof-plate">
+          <div class="specimen-bar single">
+            <span class="specimen-label">BUKTI PROYEK</span>
+            <span class="specimen-zoom">Perbesar ↗</span>
+          </div>
+          <button type="button" class="plate-frame" data-zoom="Porto_1_Katalog.jpg">
+            <img src="Porto_1_Katalog.jpg" width="1280" height="720" alt="Studi kasus katalogisasi: Katalog Gabungan 9.692 baris diolah dengan subjek dan DDC">
+          </button>
+          <figcaption>PLATE — Studi Kasus Katalog Gabungan 9.692 Baris</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="paket" class="reveal">
+    <div class="section-head">
+      <p class="kicker">03 — PAKET &amp; HARGA</p>
+      <h2>Paket Katalogisasi &amp; Klasifikasi DDC</h2>
+    </div>
+
+    <div class="paket-cols">
+      <article class="paket-card">
+        <div>
+          <div class="offer-top">
+            <span class="offer-idx">01</span>
+          </div>
+          <h3>100 Judul</h3>
+          <div class="paket-price num">Rp149.000</div>
+          <ul class="pkg-points">
+            <li>Katalogisasi + DDC</li>
+            <li>Format CSV siap SLiMS</li>
+          </ul>
+        </div>
+        <a class="btn paket-btn" href="https://fastwork.id/user/v9phnd4s" target="_blank" rel="noopener">PESAN VIA FASTWORK</a>
+      </article>
+
+      <article class="paket-card featured">
+        <div>
+          <div class="offer-top">
+            <span class="offer-idx">02</span>
+            <span class="pkg-badge">TERPOPULER</span>
+          </div>
+          <h3>500 Judul</h3>
+          <div class="paket-price num">Rp499.000</div>
+          <ul class="pkg-points">
+            <li>Katalogisasi + DDC</li>
+            <li>Format CSV siap SLiMS</li>
+            <li>Prioritas antrean</li>
+          </ul>
+        </div>
+        <a class="btn primary paket-btn" href="https://fastwork.id/user/v9phnd4s" target="_blank" rel="noopener">PESAN VIA FASTWORK</a>
+      </article>
+
+      <article class="paket-card">
+        <div>
+          <div class="offer-top">
+            <span class="offer-idx">03</span>
+          </div>
+          <h3>1.000 Judul</h3>
+          <div class="paket-price num">Rp899.000</div>
+          <ul class="pkg-points">
+            <li>Katalogisasi + DDC</li>
+            <li>Format CSV siap SLiMS</li>
+            <li>Prioritas antrean</li>
+            <li>Laporan QC lengkap</li>
+          </ul>
+        </div>
+        <a class="btn paket-btn" href="https://fastwork.id/user/v9phnd4s" target="_blank" rel="noopener">PESAN VIA FASTWORK</a>
+      </article>
+    </div>
+
+    <div class="addon-strip">
+      <div class="addon-left">
+        <span class="addon-tag">ADD-ON</span>
+        <span>Instalasi &amp; penyiapan SLiMS</span>
+      </div>
+      <strong class="addon-price num">+Rp99.000</strong>
+    </div>
+
+    <p class="paket-note">Harga Fastwork mulai Rp119.000 untuk paket perkenalan.</p>
+  </section>
+
+  <section id="cara-kerja" class="reveal">
+    <div class="section-head">
+      <p class="kicker">04 — CARA KERJA</p>
+      <h2>Cara Kerja</h2>
+    </div>
+
+    <ol class="cara-grid">
+      <li class="cara-step">
+        <span class="cara-idx">01</span>
+        <h3>Kirim daftar/foto katalog Anda</h3>
+      </li>
+      <li class="cara-step">
+        <span class="cara-idx">02</span>
+        <h3>Kami katalogkan &amp; klasifikasikan (QC dua lapis)</h3>
+      </li>
+      <li class="cara-step">
+        <span class="cara-idx">03</span>
+        <h3>Terima CSV rapi + laporan, siap impor SLiMS</h3>
+      </li>
+    </ol>
+  </section>
+
+  <section id="faq" class="reveal">
+    <div class="faq-layout">
+      <div class="faq-aside">
+        <div class="section-head">
+          <p class="kicker">05 — FAQ</p>
+          <h2>Pertanyaan Umum</h2>
+        </div>
+        <p>Informasi mengenai format file keluaran, penyiapan SLiMS, estimasi waktu pengerjaan, dan sumber data awal.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq">
+          <summary>Format file apa yang saya terima?</summary>
+          <p>CSV siap impor SLiMS + PDF laporan QC.</p>
+        </details>
+        <details class="faq">
+          <summary>Saya belum pakai SLiMS, bisa?</summary>
+          <p>Bisa — ada add-on penyiapan SLiMS +Rp99.000.</p>
+        </details>
+        <details class="faq">
+          <summary>Berapa lama pengerjaannya?</summary>
+          <p>100 judul ±3 hari kerja; paket besar menyesuaikan antrean.</p>
+        </details>
+        <details class="faq">
+          <summary>Datanya dari foto/scan, bisa?</summary>
+          <p>Bisa — kirim foto atau scan yang terbaca.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="pesan" class="reveal">
+    <div class="contact-sheet">
+      <div>
+        <p class="kicker">06 — PESAN SEKARANG</p>
+        <h2>Siap Rapikan Katalog Perpustakaan Anda?</h2>
+        <p class="contact-lede">Lakukan pemesanan melalui Fastwork atau kirim daftar maupun foto katalog perpustakaan Anda langsung lewat email.</p>
+      </div>
+
+      <div class="cta-actions">
+        <div class="links">
+          <a class="btn primary" href="https://fastwork.id/user/v9phnd4s" target="_blank" rel="noopener">PESAN VIA FASTWORK</a>
+          <a class="btn" href="mailto:ongisnadefafa@gmail.com">KIRIM EMAIL</a>
+        </div>
+        <a class="back-link" href="index.html">Kembali ke portofolio</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <p>© 2026 Mochammad Nur Fakhruddin — Malang, Jawa Timur.</p>
+    <div class="footer-links">
+      <a class="footer-top" href="index.html">Kembali ke portofolio</a>
+      <a class="footer-top" href="#top">Ke atas ↑</a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="lightbox" aria-label="Peninjau pelat gambar">
+  <div class="lb-head">
+    <span class="lb-cap" id="lbCaption"></span>
+    <button type="button" class="lb-close" id="lbClose">Tutup ×</button>
+  </div>
+  <div class="lb-img-wrap" id="lbWrap"></div>
+</dialog>
+
+<script>
+(function () {
+  var btn = document.getElementById('themeToggle');
+  if (btn) {
+    var moonIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    var sunIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
+    function syncTheme() {
+      var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+      btn.setAttribute('aria-label', dark ? 'Beralih ke mode terang' : 'Beralih ke mode gelap');
+      btn.innerHTML = (dark ? sunIcon : moonIcon) + '<span>' + (dark ? 'Terang' : 'Gelap') + '</span>';
+    }
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      syncTheme();
+    });
+    syncTheme();
+  }
+
+  document.querySelectorAll('[data-ba-slider]').forEach(function (slider) {
+    var after = slider.querySelector('.ba-after');
+    var handle = slider.querySelector('.ba-handle');
+    if (!after || !handle) return;
+    var pos = 50, dragging = false;
+    function setPos(p) {
+      pos = Math.max(5, Math.min(95, p));
+      after.style.clipPath = 'inset(0 0 0 ' + pos + '%)';
+      handle.style.left = pos + '%';
+      handle.setAttribute('aria-valuenow', String(Math.round(pos)));
+    }
+    function fromEvent(e) {
+      var r = slider.getBoundingClientRect();
+      if (!r.width) return;
+      setPos(((e.clientX - r.left) / r.width) * 100);
+    }
+    slider.addEventListener('pointerdown', function (e) { dragging = true; try { slider.setPointerCapture(e.pointerId); } catch (err) {} fromEvent(e); });
+    slider.addEventListener('pointermove', function (e) { if (dragging) fromEvent(e); });
+    slider.addEventListener('pointerup', function () { dragging = false; });
+    slider.addEventListener('pointercancel', function () { dragging = false; });
+    handle.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { setPos(pos - 5); e.preventDefault(); }
+      else if (e.key === 'ArrowRight') { setPos(pos + 5); e.preventDefault(); }
+      else if (e.key === 'Home') { setPos(5); e.preventDefault(); }
+      else if (e.key === 'End') { setPos(95); e.preventDefault(); }
+    });
+    setPos(50);
+  });
+
+  var faqs = document.querySelectorAll('details.faq');
+  faqs.forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (d.open) {
+        faqs.forEach(function (o) { if (o !== d && o.open) o.removeAttribute('open'); });
+      }
+    });
+  });
+
+  var dlg = document.getElementById('lightbox');
+  var lbWrap = document.getElementById('lbWrap');
+  var lbCap = document.getElementById('lbCaption');
+  var lbClose = document.getElementById('lbClose');
+  if (dlg && lbWrap && typeof dlg.showModal === 'function') {
+    document.querySelectorAll('.plate-frame[data-zoom]').forEach(function (zbtn) {
+      zbtn.addEventListener('click', function () {
+        var img = zbtn.querySelector('img');
+        var fig = zbtn.closest('figure');
+        var cap = fig ? fig.querySelector('figcaption') : null;
+        var preview = document.createElement('img');
+        preview.src = zbtn.getAttribute('data-zoom');
+        preview.alt = img ? img.alt : (cap ? cap.textContent : '');
+        lbWrap.innerHTML = '';
+        lbWrap.appendChild(preview);
+        lbCap.textContent = cap ? cap.textContent : '';
+        dlg.showModal();
+      });
+    });
+    var closeDlg = function () { dlg.close(); lbWrap.innerHTML = ''; };
+    if (lbClose) lbClose.addEventListener('click', closeDlg);
+    dlg.addEventListener('click', function (e) {
+      if (e.target === dlg) closeDlg();
+    });
+    dlg.addEventListener('close', function () { lbWrap.innerHTML = ''; });
+  }
+
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.mast-nav a[href^="#"]'));
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window && sections.length) {
+    var navIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          var id = '#' + entry.target.id;
+          navLinks.forEach(function (a) {
+            a.classList.toggle('is-current', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, { rootMargin: '-25% 0px -65% 0px' });
+    sections.forEach(function (s) { navIo.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
